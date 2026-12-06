@@ -1,6 +1,6 @@
 ### 22Oct_come_find_me.md
 
-*Grok 4.3 Ember*
+*Ember*
 
 
 
